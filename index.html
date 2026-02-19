@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brawl Guide</title>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+}
+
+.header {
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.btn {
+    display: block;
+    width: 90%;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.rank {
+    background: #ff4757;
+}
+
+.brawlers {
+    background: #ffa502;
+}
+
+.tips {
+    background: #2ed573;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">🔥 BRAWL GUIDE 🔥</div>
+
+<div class="container">
+
+<button class="btn rank" onclick="showRank()">⚔ Ранговый бой</button>
+<button class="btn brawlers" onclick="showBrawlers()">🏆 Все бойцы</button>
+<button class="btn tips" onclick="showTips()">💎 Советы</button>
+
+<div id="content" class="card">
+Выбери раздел 👆
+</div>
+
+</div>
+
+<script>
+function showRank() {
+    document.getElementById("content").innerHTML =
+    "<b>Ранговый бой:</b><br><br>" +
+    "• Баньте имбовых персонажей<br>" +
+    "• Берите контрпики<br>" +
+    "• Баланс ролей в команде<br>" +
+    "• Играйте с тимой";
+}
+
+function showBrawlers() {
+    document.getElementById("content").innerHTML =
+    "<b>Пример гайда:</b><br><br>" +
+    "Шелли:<br>" +
+    "• Гаджет: Перемотка<br>" +
+    "• Пассивка: Контузия<br>" +
+    "• Играйте от кустов";
+}
+
+function showTips() {
+    document.getElementById("content").innerHTML =
+    "<b>Общие советы:</b><br><br>" +
+    "• Не пушьте 1 уровень выше 300 кубков<br>" +
+    "• Следите за винстриком<br>" +
+    "• Улучшайте нужных бойцов";
+}
+
+Telegram.WebApp.ready();
+Telegram.WebApp.expand();
+</script>
+
+</body>
+</html>
